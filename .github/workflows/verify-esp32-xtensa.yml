@@ -50,10 +50,16 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Cache Playwright Chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}
+
       - name: Install Playwright Chromium
         working-directory: compiler
         run: |
-          npm ci || npm install --no-save playwright
+          npm install --no-save playwright
           npx playwright install --with-deps chromium
 
       - name: Checkout esp32-emu (ESP32 L2)
@@ -62,15 +68,19 @@ jobs:
       - name: Run L1+L2 Clang-WASM (live Worker download)
         working-directory: compiler
         run: |
+          set -o pipefail
           LIMIT_B="${{ github.event.inputs.limit_boards || '0' }}"
           LIMIT_L="${{ github.event.inputs.limit_libs || '0' }}"
-          node scripts/l1-l2-verify.mjs \
+          if ! node scripts/l1-l2-verify.mjs \
             --family esp32-xtensa \
             --backend clang \
             --tests-dir "${{ github.workspace }}/tests" --emu-dir /tmp/emu \
             --limit-boards "$LIMIT_B" \
             --limit-libs "$LIMIT_L" \
-            --out "/tmp/verify-esp32-xtensa-clang.json"
+            --out "/tmp/verify-esp32-xtensa-clang.json" 2>&1 | tee /tmp/run.log; then
+            echo "::error::$(tail -n 5 /tmp/run.log | tr '\n' ' ' | cut -c1-450)"
+            exit 1
+          fi
 
       - uses: actions/upload-artifact@v4
         if: always()
@@ -121,10 +131,16 @@ jobs:
           "$HOME/.local/bin/arduino-cli" lib update-index
           bash tests/scripts/install-100-libs.sh
 
+      - name: Cache Playwright Chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}
+
       - name: Install Playwright Chromium
         working-directory: compiler
         run: |
-          npm ci || npm install --no-save playwright
+          npm install --no-save playwright
           npx playwright install --with-deps chromium
 
       - name: Checkout esp32-emu (ESP32 L2)
@@ -133,15 +149,19 @@ jobs:
       - name: Run L1+L2 GCC-WASM + arduino-cli (live Worker download)
         working-directory: compiler
         run: |
+          set -o pipefail
           LIMIT_B="${{ github.event.inputs.limit_boards || '0' }}"
           LIMIT_L="${{ github.event.inputs.limit_libs || '0' }}"
-          node scripts/l1-l2-verify.mjs \
+          if ! node scripts/l1-l2-verify.mjs \
             --family esp32-xtensa \
             --backend gcc+cli \
             --tests-dir "${{ github.workspace }}/tests" --emu-dir /tmp/emu \
             --limit-boards "$LIMIT_B" \
             --limit-libs "$LIMIT_L" \
-            --out "/tmp/verify-esp32-xtensa-gcc-cli.json"
+            --out "/tmp/verify-esp32-xtensa-gcc-cli.json" 2>&1 | tee /tmp/run.log; then
+            echo "::error::$(tail -n 5 /tmp/run.log | tr '\n' ' ' | cut -c1-450)"
+            exit 1
+          fi
 
       - uses: actions/upload-artifact@v4
         if: always()

@@ -44,25 +44,34 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Cache Playwright Chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}
+
       - name: Install Playwright Chromium & avr8js
         working-directory: compiler
         run: |
-          npm ci || npm install --no-save playwright
-          npm install --no-save avr8js
+          npm install --no-save playwright avr8js
           npx playwright install --with-deps chromium
 
       - name: Run SDK verification (${{ matrix.mode }})
         working-directory: compiler
         run: |
+          set -o pipefail
           REQ="${{ github.event.inputs.sdk_mode || 'all' }}"
           if [ "$REQ" != "all" ] && [ "$REQ" != "${{ matrix.mode }}" ]; then
             echo "Skipping ${{ matrix.mode }} (requested $REQ)"
             exit 0
           fi
-          node scripts/l1-l2-verify.mjs \
+          if ! node scripts/l1-l2-verify.mjs \
             --sdk-mode "${{ matrix.mode }}" \
             --tests-dir "${{ github.workspace }}/tests" \
-            --out "/tmp/verify-sdks-${{ matrix.mode }}.json"
+            --out "/tmp/verify-sdks-${{ matrix.mode }}.json" 2>&1 | tee /tmp/run.log; then
+            echo "::error::$(tail -n 5 /tmp/run.log | tr '\n' ' ' | cut -c1-450)"
+            exit 1
+          fi
 
       - uses: actions/upload-artifact@v4
         if: always()
