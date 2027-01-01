@@ -1,0 +1,10 @@
+{
+  "rank": 49,
+  "library": "Arduino Modbus",
+  "header": "ArduinoModbus.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=49",
+  "realApiExercise": false
+}

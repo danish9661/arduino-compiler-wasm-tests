@@ -1,0 +1,7 @@
+{
+  "mode": "zephyr",
+  "family": "rp2040",
+  "fqbn": "rp2040:rp2040:rpipico",
+  "backend": "clang",
+  "expectNeedle": "ZEP_OK=42"
+}

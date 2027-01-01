@@ -1,0 +1,7 @@
+{
+  "mode": "platformio",
+  "family": "stm32",
+  "fqbn": "STMicroelectronics:stm32:GenF1:pnum=BLUEPILL_F103C8",
+  "backend": "clang",
+  "expectNeedle": "PIO_OK=42"
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 26,
+  "library": "Adafruit MCP9808 Library",
+  "header": "Adafruit_MCP9808.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=26",
+  "realApiExercise": false
+}

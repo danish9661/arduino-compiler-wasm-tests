@@ -1,0 +1,10 @@
+{
+  "rank": 88,
+  "library": "TM1637",
+  "header": "TM1637Display.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=88",
+  "realApiExercise": false
+}

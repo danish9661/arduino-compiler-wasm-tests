@@ -1,0 +1,10 @@
+{
+  "rank": 53,
+  "library": "ArduinoBLE",
+  "header": "ArduinoBLE.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=53",
+  "realApiExercise": false
+}

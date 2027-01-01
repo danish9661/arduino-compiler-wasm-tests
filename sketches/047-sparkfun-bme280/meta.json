@@ -1,0 +1,10 @@
+{
+  "rank": 47,
+  "library": "SparkFun BME280",
+  "header": "SparkFunBME280.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=47",
+  "realApiExercise": false
+}

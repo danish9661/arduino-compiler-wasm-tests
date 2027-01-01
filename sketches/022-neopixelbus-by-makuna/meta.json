@@ -1,0 +1,10 @@
+{
+  "rank": 22,
+  "library": "NeoPixelBus by Makuna",
+  "header": "NeoPixelBrightnessBus.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=22",
+  "realApiExercise": false
+}

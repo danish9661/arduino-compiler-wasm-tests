@@ -1,0 +1,71 @@
+# Multi-file SDK verification: PlatformIO, Zephyr, and bare-metal SDKs
+# (picosdk, stm32cube, espidf) using live Cloudflare Worker bundle downloads.
+name: verify-sdks
+
+on:
+  workflow_dispatch:
+    inputs:
+      sdk_mode:
+        description: 'all | platformio | zephyr | bare-metal'
+        required: false
+        default: 'all'
+  schedule:
+    - cron: '0 4 * * 0'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-sdks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sdks:
+    name: "SDK Verify (${{ matrix.mode }})"
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [platformio, zephyr, bare-metal]
+    steps:
+      - name: Checkout tests repo
+        uses: actions/checkout@v4
+        with:
+          path: tests
+
+      - name: Checkout arduino-compiler-wasm
+        uses: actions/checkout@v4
+        with:
+          repository: danish9661/arduino-compiler-wasm
+          path: compiler
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Playwright Chromium & avr8js
+        working-directory: compiler
+        run: |
+          npm ci || npm install --no-save playwright
+          npm install --no-save avr8js
+          npx playwright install --with-deps chromium
+
+      - name: Run SDK verification (${{ matrix.mode }})
+        working-directory: compiler
+        run: |
+          REQ="${{ github.event.inputs.sdk_mode || 'all' }}"
+          if [ "$REQ" != "all" ] && [ "$REQ" != "${{ matrix.mode }}" ]; then
+            echo "Skipping ${{ matrix.mode }} (requested $REQ)"
+            exit 0
+          fi
+          node scripts/l1-l2-verify.mjs \
+            --sdk-mode "${{ matrix.mode }}" \
+            --tests-dir "${{ github.workspace }}/tests" \
+            --out "/tmp/verify-sdks-${{ matrix.mode }}.json"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verify-sdks-${{ matrix.mode }}
+          path: /tmp/verify-sdks-${{ matrix.mode }}.json

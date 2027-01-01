@@ -1,0 +1,12 @@
+{
+  "rank": 101,
+  "library": null,
+  "zipFile": "ZipTestLib.zip",
+  "cliLibDir": "../../cli-libs",
+  "header": "ZipTestLib.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "ZIP_OK=19",
+  "realApiExercise": true
+}

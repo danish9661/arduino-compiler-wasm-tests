@@ -1,0 +1,10 @@
+{
+  "rank": 52,
+  "library": "Ethernet",
+  "header": "Ethernet.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=52",
+  "realApiExercise": false
+}

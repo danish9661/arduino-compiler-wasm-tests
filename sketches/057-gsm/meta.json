@@ -1,0 +1,10 @@
+{
+  "rank": 57,
+  "library": "GSM",
+  "header": "GSM.h",
+  "architectures": [
+    "avr"
+  ],
+  "expectNeedle": "LIB_OK=57",
+  "realApiExercise": false
+}

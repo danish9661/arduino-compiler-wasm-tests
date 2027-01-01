@@ -1,0 +1,11 @@
+{
+  "rank": 65,
+  "library": "AsyncMqttClient",
+  "header": "AsyncMqttClient.h",
+  "architectures": [
+    "esp8266",
+    "esp32"
+  ],
+  "expectNeedle": "LIB_OK=65",
+  "realApiExercise": false
+}

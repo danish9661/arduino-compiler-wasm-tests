@@ -1,0 +1,10 @@
+{
+  "rank": 30,
+  "library": "CapacitiveSensor",
+  "header": "CapacitiveSensor.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=30",
+  "realApiExercise": false
+}

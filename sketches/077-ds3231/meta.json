@@ -1,0 +1,10 @@
+{
+  "rank": 77,
+  "library": "DS3231",
+  "header": "DS3231.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=77",
+  "realApiExercise": false
+}

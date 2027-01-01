@@ -1,0 +1,10 @@
+{
+  "rank": 93,
+  "library": "WS2812FX",
+  "header": "WS2812FX.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=93",
+  "realApiExercise": false
+}

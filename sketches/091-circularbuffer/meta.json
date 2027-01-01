@@ -1,0 +1,10 @@
+{
+  "rank": 91,
+  "library": "CircularBuffer",
+  "header": "CircularBuffer.hpp",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=91",
+  "realApiExercise": true
+}

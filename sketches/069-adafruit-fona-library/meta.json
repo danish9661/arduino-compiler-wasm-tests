@@ -1,0 +1,10 @@
+{
+  "rank": 69,
+  "library": "Adafruit FONA Library",
+  "header": "Adafruit_FONA.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=69",
+  "realApiExercise": false
+}

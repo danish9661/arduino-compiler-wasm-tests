@@ -1,0 +1,10 @@
+{
+  "rank": 80,
+  "library": "MsTimer2",
+  "header": "MsTimer2.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=80",
+  "realApiExercise": false
+}

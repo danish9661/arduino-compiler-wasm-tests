@@ -1,0 +1,10 @@
+{
+  "rank": 82,
+  "library": "AccelStepper",
+  "header": "AccelStepper.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=82",
+  "realApiExercise": true
+}

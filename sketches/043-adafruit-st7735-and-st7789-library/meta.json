@@ -1,0 +1,10 @@
+{
+  "rank": 43,
+  "library": "Adafruit ST7735 and ST7789 Library",
+  "header": "Adafruit_ST7735.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=43",
+  "realApiExercise": false
+}

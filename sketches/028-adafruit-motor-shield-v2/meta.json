@@ -1,0 +1,10 @@
+{
+  "rank": 28,
+  "library": "Adafruit Motor Shield V2",
+  "header": "Adafruit_MotorShield.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=28",
+  "realApiExercise": false
+}

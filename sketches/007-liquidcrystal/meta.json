@@ -1,0 +1,10 @@
+{
+  "rank": 7,
+  "library": "LiquidCrystal",
+  "header": "LiquidCrystal.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=7",
+  "realApiExercise": true
+}

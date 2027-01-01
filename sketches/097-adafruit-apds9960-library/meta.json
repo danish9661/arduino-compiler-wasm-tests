@@ -1,0 +1,10 @@
+{
+  "rank": 97,
+  "library": "Adafruit APDS9960 Library",
+  "header": "Adafruit_APDS9960.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=97",
+  "realApiExercise": false
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 84,
+  "library": "Keypad",
+  "header": "Key.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=84",
+  "realApiExercise": false
+}

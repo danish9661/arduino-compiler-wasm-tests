@@ -1,0 +1,10 @@
+{
+  "rank": 11,
+  "library": "Adafruit NeoPixel",
+  "header": "Adafruit_NeoPixel.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=11",
+  "realApiExercise": true
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 89,
+  "library": "LedControl",
+  "header": "LedControl.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=89",
+  "realApiExercise": false
+}

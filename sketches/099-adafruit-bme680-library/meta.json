@@ -1,0 +1,10 @@
+{
+  "rank": 99,
+  "library": "Adafruit BME680 Library",
+  "header": "Adafruit_BME680.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=99",
+  "realApiExercise": false
+}

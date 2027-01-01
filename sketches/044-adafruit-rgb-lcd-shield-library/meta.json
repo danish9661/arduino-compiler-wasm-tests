@@ -1,0 +1,10 @@
+{
+  "rank": 44,
+  "library": "Adafruit RGB LCD Shield Library",
+  "header": "Adafruit_RGBLCDShield.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=44",
+  "realApiExercise": false
+}

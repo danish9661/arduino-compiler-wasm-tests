@@ -1,0 +1,8 @@
+{
+  "mode": "bare-metal",
+  "sdk": "espidf",
+  "family": "esp32-rv32",
+  "fqbn": "esp32:esp32:esp32c6",
+  "backend": "clang",
+  "expectNeedle": ""
+}

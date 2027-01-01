@@ -1,0 +1,10 @@
+{
+  "rank": 64,
+  "library": "AsyncTCP",
+  "header": "AsyncTCP.h",
+  "architectures": [
+    "esp32"
+  ],
+  "expectNeedle": "LIB_OK=64",
+  "realApiExercise": false
+}

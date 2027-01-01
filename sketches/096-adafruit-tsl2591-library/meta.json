@@ -1,0 +1,10 @@
+{
+  "rank": 96,
+  "library": "Adafruit TSL2591 Library",
+  "header": "Adafruit_TSL2591.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=96",
+  "realApiExercise": false
+}

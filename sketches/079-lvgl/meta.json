@@ -1,0 +1,10 @@
+{
+  "rank": 79,
+  "library": "lvgl",
+  "header": "lvgl.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=79",
+  "realApiExercise": false
+}

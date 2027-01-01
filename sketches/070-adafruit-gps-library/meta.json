@@ -1,0 +1,10 @@
+{
+  "rank": 70,
+  "library": "Adafruit GPS Library",
+  "header": "Adafruit_GNSS.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=70",
+  "realApiExercise": false
+}

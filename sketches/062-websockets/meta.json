@@ -1,0 +1,10 @@
+{
+  "rank": 62,
+  "library": "WebSockets",
+  "header": "WebSockets.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=62",
+  "realApiExercise": false
+}

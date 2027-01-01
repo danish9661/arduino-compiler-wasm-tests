@@ -1,0 +1,10 @@
+{
+  "rank": 25,
+  "library": "Adafruit SHT31 Library",
+  "header": "Adafruit_SHT31.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=25",
+  "realApiExercise": false
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 100,
+  "library": "Adafruit VEML7700 Library",
+  "header": "Adafruit_VEML7700.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=100",
+  "realApiExercise": false
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 81,
+  "library": "SimpleTimer",
+  "header": "SimpleTimer.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=81",
+  "realApiExercise": false
+}

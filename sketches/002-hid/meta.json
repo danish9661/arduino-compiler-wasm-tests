@@ -1,0 +1,10 @@
+{
+  "rank": 2,
+  "library": "HID",
+  "header": "HID.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=2",
+  "realApiExercise": false
+}

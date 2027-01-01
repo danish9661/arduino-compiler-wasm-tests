@@ -1,0 +1,10 @@
+{
+  "rank": 42,
+  "library": "Adafruit ILI9341",
+  "header": "Adafruit_ILI9341.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=42",
+  "realApiExercise": false
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 16,
+  "library": "DHT sensor library",
+  "header": "DHT.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=16",
+  "realApiExercise": true
+}

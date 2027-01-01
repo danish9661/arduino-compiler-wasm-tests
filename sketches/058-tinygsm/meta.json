@@ -1,0 +1,10 @@
+{
+  "rank": 58,
+  "library": "TinyGSM",
+  "header": "TinyGsmClient.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=58",
+  "realApiExercise": false
+}

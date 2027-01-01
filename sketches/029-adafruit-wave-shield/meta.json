@@ -1,0 +1,10 @@
+{
+  "rank": 29,
+  "library": "Adafruit Wave Shield",
+  "header": "WaveHC.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=29",
+  "realApiExercise": false
+}

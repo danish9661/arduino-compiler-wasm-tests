@@ -1,0 +1,10 @@
+{
+  "rank": 61,
+  "library": "ArduinoBearSSL",
+  "header": "ArduinoBearSSL.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=61",
+  "realApiExercise": false
+}

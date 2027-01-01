@@ -1,0 +1,7 @@
+{
+  "mode": "platformio",
+  "family": "renesas",
+  "fqbn": "arduino:renesas_uno:minima",
+  "backend": "clang",
+  "expectNeedle": "PIO_OK=42"
+}

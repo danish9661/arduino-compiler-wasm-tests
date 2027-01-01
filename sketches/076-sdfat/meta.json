@@ -1,0 +1,10 @@
+{
+  "rank": 76,
+  "library": "SdFat",
+  "header": "BufferedPrint.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=76",
+  "realApiExercise": false
+}

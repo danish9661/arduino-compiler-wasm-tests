@@ -1,0 +1,10 @@
+{
+  "rank": 8,
+  "library": "Stepper",
+  "header": "Stepper.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=8",
+  "realApiExercise": true
+}

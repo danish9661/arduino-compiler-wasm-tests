@@ -1,0 +1,10 @@
+{
+  "rank": 31,
+  "library": "TimerOne",
+  "header": "TimerOne.h",
+  "architectures": [
+    "avr"
+  ],
+  "expectNeedle": "LIB_OK=31",
+  "realApiExercise": false
+}

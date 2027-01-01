@@ -1,0 +1,10 @@
+{
+  "rank": 35,
+  "library": "OneWire",
+  "header": "OneWire.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=35",
+  "realApiExercise": true
+}

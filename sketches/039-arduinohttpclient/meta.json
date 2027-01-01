@@ -1,0 +1,10 @@
+{
+  "rank": 39,
+  "library": "ArduinoHttpClient",
+  "header": "ArduinoHttpClient.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=39",
+  "realApiExercise": false
+}

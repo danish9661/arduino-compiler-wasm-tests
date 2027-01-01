@@ -1,0 +1,11 @@
+{
+  "rank": 20,
+  "library": "U8glib",
+  "header": "U8glib.h",
+  "architectures": [
+    "avr",
+    "sam"
+  ],
+  "expectNeedle": "LIB_OK=20",
+  "realApiExercise": false
+}

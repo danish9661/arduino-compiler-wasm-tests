@@ -1,0 +1,8 @@
+{
+  "mode": "bare-metal",
+  "sdk": "picosdk",
+  "family": "rp2040",
+  "fqbn": "rp2040:rp2040:rpipico",
+  "backend": "clang",
+  "expectNeedle": ""
+}

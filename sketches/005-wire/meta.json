@@ -1,0 +1,10 @@
+{
+  "rank": 5,
+  "library": "Wire",
+  "header": "Wire.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=5",
+  "realApiExercise": true
+}

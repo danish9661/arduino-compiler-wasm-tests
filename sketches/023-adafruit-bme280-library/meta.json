@@ -1,0 +1,10 @@
+{
+  "rank": 23,
+  "library": "Adafruit BME280 Library",
+  "header": "Adafruit_BME280.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=23",
+  "realApiExercise": false
+}

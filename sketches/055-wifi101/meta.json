@@ -1,0 +1,10 @@
+{
+  "rank": 55,
+  "library": "WiFi101",
+  "header": "WiFi101.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=55",
+  "realApiExercise": false
+}

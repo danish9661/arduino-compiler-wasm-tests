@@ -1,0 +1,10 @@
+{
+  "rank": 78,
+  "library": "TFT_eSPI",
+  "header": "TFT_eSPI.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=78",
+  "realApiExercise": false
+}

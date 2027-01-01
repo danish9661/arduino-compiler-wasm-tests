@@ -1,0 +1,150 @@
+# Full L1 (compile) + L2 (emulator) verification for stm32 (13 boards (shard 3/4)).
+# 2 parallel jobs:
+#   - Job A: Clang-WASM (streams bundles live via Cloudflare Worker, no local mirror)
+#   - Job B: GCC-WASM + native arduino-cli (streams bundles live via Cloudflare Worker)
+# Compiles 100 catalog multi-file sketches + 101-zip-upload (real ZipTestLib.zip).
+name: verify-stm32-3
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit_boards:
+        description: 'Optional board cap (0 = ALL boards in slice)'
+        required: false
+        default: '0'
+      limit_libs:
+        description: 'Optional sketch cap (0 = ALL 101 multi-file sketches)'
+        required: false
+        default: '0'
+  schedule:
+    - cron: '30 3 * * 0'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-stm32-3-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  ARDUINO_CLI_VERSION: '1.5.1'
+
+jobs:
+  clang-wasm:
+    name: "L1+L2 Clang-WASM (stm32 s3 · 13 boards (shard 3/4))"
+    runs-on: ubuntu-22.04
+    timeout-minutes: 360
+    steps:
+      - name: Checkout tests repo
+        uses: actions/checkout@v4
+        with:
+          path: tests
+
+      - name: Checkout arduino-compiler-wasm
+        uses: actions/checkout@v4
+        with:
+          repository: danish9661/arduino-compiler-wasm
+          path: compiler
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Playwright Chromium
+        working-directory: compiler
+        run: |
+          npm ci || npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Checkout stm32-emu (STM32 L2)
+        run: git clone --depth 1 https://github.com/danish9661/stm32-emu.git /tmp/emu
+
+      - name: Run L1+L2 Clang-WASM (live Worker download)
+        working-directory: compiler
+        run: |
+          LIMIT_B="${{ github.event.inputs.limit_boards || '0' }}"
+          LIMIT_L="${{ github.event.inputs.limit_libs || '0' }}"
+          node scripts/l1-l2-verify.mjs \
+            --family stm32 --shard 3 \
+            --backend clang \
+            --tests-dir "${{ github.workspace }}/tests" --emu-dir /tmp/emu \
+            --limit-boards "$LIMIT_B" \
+            --limit-libs "$LIMIT_L" \
+            --out "/tmp/verify-stm32-3-clang.json"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verify-stm32-3-clang
+          path: /tmp/verify-stm32-3-clang.json
+
+  gcc-and-cli:
+    name: "L1+L2 GCC-WASM + arduino-cli (stm32 s3 · 13 boards (shard 3/4))"
+    runs-on: ubuntu-22.04
+    timeout-minutes: 360
+    steps:
+      - name: Checkout tests repo
+        uses: actions/checkout@v4
+        with:
+          path: tests
+
+      - name: Checkout arduino-compiler-wasm
+        uses: actions/checkout@v4
+        with:
+          repository: danish9661/arduino-compiler-wasm
+          path: compiler
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Cache arduino-cli core (STMicroelectronics:stm32) & libraries
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.arduino15
+            ~/Arduino/libraries
+          key: arduino15-STMicroelectronics:stm32-100libs-cli-${{ env.ARDUINO_CLI_VERSION }}
+
+      - name: Install arduino-cli, board core & 100 catalog libraries
+        run: |
+          set -euo pipefail
+          mkdir -p "$HOME/.local/bin"
+          curl -fsSL https://raw.githubusercontent.com/arduino/arduino-cli/master/install.sh | BINDIR="$HOME/.local/bin" sh -s "$ARDUINO_CLI_VERSION"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          if ! "$HOME/.local/bin/arduino-cli" core list | grep -q "$(echo 'STMicroelectronics:stm32' | cut -d@ -f1)"; then
+            "$HOME/.local/bin/arduino-cli" config init --overwrite
+            "$HOME/.local/bin/arduino-cli" config add board_manager.additional_urls "https://github.com/stm32duino/BoardManagerFiles/raw/main/package_stmicroelectronics_index.json"
+            "$HOME/.local/bin/arduino-cli" core update-index
+            "$HOME/.local/bin/arduino-cli" core install "STMicroelectronics:stm32"
+          fi
+          "$HOME/.local/bin/arduino-cli" lib update-index
+          bash tests/scripts/install-100-libs.sh
+
+      - name: Install Playwright Chromium
+        working-directory: compiler
+        run: |
+          npm ci || npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Checkout stm32-emu (STM32 L2)
+        run: git clone --depth 1 https://github.com/danish9661/stm32-emu.git /tmp/emu
+
+      - name: Run L1+L2 GCC-WASM + arduino-cli (live Worker download)
+        working-directory: compiler
+        run: |
+          LIMIT_B="${{ github.event.inputs.limit_boards || '0' }}"
+          LIMIT_L="${{ github.event.inputs.limit_libs || '0' }}"
+          node scripts/l1-l2-verify.mjs \
+            --family stm32 --shard 3 \
+            --backend gcc+cli \
+            --tests-dir "${{ github.workspace }}/tests" --emu-dir /tmp/emu \
+            --limit-boards "$LIMIT_B" \
+            --limit-libs "$LIMIT_L" \
+            --out "/tmp/verify-stm32-3-gcc-cli.json"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verify-stm32-3-gcc-cli
+          path: /tmp/verify-stm32-3-gcc-cli.json

@@ -1,0 +1,10 @@
+{
+  "rank": 87,
+  "library": "AltSoftSerial",
+  "header": "AltSoftSerial.h",
+  "architectures": [
+    "avr"
+  ],
+  "expectNeedle": "LIB_OK=87",
+  "realApiExercise": false
+}

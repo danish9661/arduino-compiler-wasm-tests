@@ -1,0 +1,10 @@
+{
+  "rank": 15,
+  "library": "Adafruit Unified Sensor",
+  "header": "Adafruit_Sensor.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=15",
+  "realApiExercise": false
+}

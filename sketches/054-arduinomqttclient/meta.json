@@ -1,0 +1,10 @@
+{
+  "rank": 54,
+  "library": "ArduinoMqttClient",
+  "header": "ArduinoMqttClient.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=54",
+  "realApiExercise": false
+}

@@ -1,0 +1,15 @@
+{
+  "rank": 72,
+  "library": "NeoGPS",
+  "header": "NMEAGPS.h",
+  "architectures": [
+    "avr",
+    "samd",
+    "sam",
+    "esp8266",
+    "arc32",
+    "esp32"
+  ],
+  "expectNeedle": "LIB_OK=72",
+  "realApiExercise": false
+}

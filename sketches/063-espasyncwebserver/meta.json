@@ -1,0 +1,11 @@
+{
+  "rank": 63,
+  "library": "ESPAsyncWebServer",
+  "header": "ESPAsyncWebServer.h",
+  "architectures": [
+    "esp8266",
+    "esp32"
+  ],
+  "expectNeedle": "LIB_OK=63",
+  "realApiExercise": false
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 71,
+  "library": "TinyGPSPlus",
+  "header": "TinyGPS++.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=71",
+  "realApiExercise": true
+}

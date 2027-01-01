@@ -1,0 +1,24 @@
+{
+  "rank": 59,
+  "library": "ArduinoIoTCloud",
+  "header": "ArduinoIoTCloud.h",
+  "architectures": [
+    "mbed",
+    "samd",
+    "esp8266",
+    "mbed_nano",
+    "mbed_portenta",
+    "mbed_nicla",
+    "esp32",
+    "mbed_opta",
+    "mbed_giga",
+    "renesas_portenta",
+    "renesas_uno",
+    "mbed_edge",
+    "stm32",
+    "zephyr",
+    "zephyr_main"
+  ],
+  "expectNeedle": "LIB_OK=59",
+  "realApiExercise": false
+}

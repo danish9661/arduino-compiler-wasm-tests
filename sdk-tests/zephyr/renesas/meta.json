@@ -1,0 +1,7 @@
+{
+  "mode": "zephyr",
+  "family": "renesas",
+  "fqbn": "arduino:renesas_uno:minima",
+  "backend": "clang",
+  "expectNeedle": "ZEP_OK=42"
+}

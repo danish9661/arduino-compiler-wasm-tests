@@ -1,0 +1,10 @@
+{
+  "rank": 86,
+  "library": "Bounce2",
+  "header": "Bounce2.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=86",
+  "realApiExercise": true
+}

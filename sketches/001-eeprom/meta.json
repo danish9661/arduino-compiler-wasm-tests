@@ -1,0 +1,10 @@
+{
+  "rank": 1,
+  "library": "EEPROM",
+  "header": "EEPROM.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=1",
+  "realApiExercise": true
+}

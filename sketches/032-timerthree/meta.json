@@ -1,0 +1,10 @@
+{
+  "rank": 32,
+  "library": "TimerThree",
+  "header": "TimerThree.h",
+  "architectures": [
+    "avr"
+  ],
+  "expectNeedle": "LIB_OK=32",
+  "realApiExercise": false
+}

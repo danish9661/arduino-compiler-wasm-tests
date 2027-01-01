@@ -1,0 +1,10 @@
+{
+  "rank": 41,
+  "library": "WiFiEsp",
+  "header": "WiFiEsp.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=41",
+  "realApiExercise": false
+}

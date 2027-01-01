@@ -1,0 +1,10 @@
+{
+  "rank": 45,
+  "library": "Adafruit PN532 Library",
+  "header": "Adafruit_PN532.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=45",
+  "realApiExercise": false
+}

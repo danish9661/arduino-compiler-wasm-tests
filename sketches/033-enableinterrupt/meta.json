@@ -1,0 +1,10 @@
+{
+  "rank": 33,
+  "library": "EnableInterrupt",
+  "header": "EnableInterrupt.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=33",
+  "realApiExercise": false
+}

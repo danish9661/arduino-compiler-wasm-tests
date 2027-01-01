@@ -1,0 +1,10 @@
+{
+  "rank": 10,
+  "library": "FastLED",
+  "header": "FastLED.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=10",
+  "realApiExercise": false
+}

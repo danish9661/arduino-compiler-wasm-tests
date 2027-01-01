@@ -1,0 +1,11 @@
+{
+  "rank": 74,
+  "library": "Arduino Low Power",
+  "header": "ArduinoLowPower.h",
+  "architectures": [
+    "samd",
+    "nrf52"
+  ],
+  "expectNeedle": "LIB_OK=74",
+  "realApiExercise": false
+}

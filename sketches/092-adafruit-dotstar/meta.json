@@ -1,0 +1,10 @@
+{
+  "rank": 92,
+  "library": "Adafruit DotStar",
+  "header": "Adafruit_DotStar.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=92",
+  "realApiExercise": false
+}

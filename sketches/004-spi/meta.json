@@ -1,0 +1,10 @@
+{
+  "rank": 4,
+  "library": "SPI",
+  "header": "SPI.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=4",
+  "realApiExercise": true
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 48,
+  "library": "Sensirion SHT31",
+  "header": "SensirionI2CSht3x.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=48",
+  "realApiExercise": false
+}

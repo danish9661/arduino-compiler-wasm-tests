@@ -1,0 +1,7 @@
+{
+  "mode": "zephyr",
+  "family": "esp32-xtensa",
+  "fqbn": "esp32:esp32:esp32s3",
+  "backend": "clang",
+  "expectNeedle": "ZEP_OK=42"
+}

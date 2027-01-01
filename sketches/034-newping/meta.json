@@ -1,0 +1,13 @@
+{
+  "rank": 34,
+  "library": "NewPing",
+  "header": "NewPing.h",
+  "architectures": [
+    "avr",
+    "arm",
+    "megaavr",
+    "esp32"
+  ],
+  "expectNeedle": "LIB_OK=34",
+  "realApiExercise": false
+}

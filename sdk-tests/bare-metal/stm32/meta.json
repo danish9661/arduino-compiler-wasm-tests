@@ -1,0 +1,8 @@
+{
+  "mode": "bare-metal",
+  "sdk": "stm32cube",
+  "family": "stm32",
+  "fqbn": "STMicroelectronics:stm32:GenF1:pnum=BLUEPILL_F103C8",
+  "backend": "clang",
+  "expectNeedle": ""
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 38,
+  "library": "Time",
+  "header": "TimeLib.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=38",
+  "realApiExercise": false
+}

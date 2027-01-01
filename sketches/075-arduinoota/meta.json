@@ -1,0 +1,10 @@
+{
+  "rank": 75,
+  "library": "ArduinoOTA",
+  "header": "InternalStorage.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=75",
+  "realApiExercise": false
+}

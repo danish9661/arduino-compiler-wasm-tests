@@ -1,0 +1,7 @@
+{
+  "mode": "zephyr",
+  "family": "avr",
+  "fqbn": "arduino:avr:uno",
+  "backend": "clang",
+  "expectNeedle": "ZEP_OK=42"
+}

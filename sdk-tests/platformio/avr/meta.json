@@ -1,0 +1,7 @@
+{
+  "mode": "platformio",
+  "family": "avr",
+  "fqbn": "arduino:avr:uno",
+  "backend": "clang",
+  "expectNeedle": "PIO_OK=42"
+}

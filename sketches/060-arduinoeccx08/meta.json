@@ -1,0 +1,18 @@
+{
+  "rank": 60,
+  "library": "ArduinoECCX08",
+  "header": "ArduinoECCX08.h",
+  "architectures": [
+    "samd",
+    "megaavr",
+    "mbed",
+    "mbed_nano",
+    "mbed_portenta",
+    "mbed_opta",
+    "mbed_giga",
+    "esp32",
+    "zephyr_main"
+  ],
+  "expectNeedle": "LIB_OK=60",
+  "realApiExercise": false
+}

@@ -1,0 +1,10 @@
+{
+  "rank": 9,
+  "library": "SD",
+  "header": "SD.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=9",
+  "realApiExercise": false
+}

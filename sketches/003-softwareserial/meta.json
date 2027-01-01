@@ -1,0 +1,10 @@
+{
+  "rank": 3,
+  "library": "SoftwareSerial",
+  "header": "SoftwareSerial.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=3",
+  "realApiExercise": false
+}

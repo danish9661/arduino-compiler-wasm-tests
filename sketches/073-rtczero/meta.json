@@ -1,0 +1,10 @@
+{
+  "rank": 73,
+  "library": "RTCZero",
+  "header": "RTCZero.h",
+  "architectures": [
+    "samd"
+  ],
+  "expectNeedle": "LIB_OK=73",
+  "realApiExercise": false
+}

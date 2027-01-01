@@ -1,0 +1,10 @@
+{
+  "rank": 98,
+  "library": "Adafruit BNO055",
+  "header": "Adafruit_BNO055.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=98",
+  "realApiExercise": false
+}

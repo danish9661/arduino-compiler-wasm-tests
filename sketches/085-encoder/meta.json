@@ -1,0 +1,10 @@
+{
+  "rank": 85,
+  "library": "Encoder",
+  "header": "Encoder.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=85",
+  "realApiExercise": false
+}

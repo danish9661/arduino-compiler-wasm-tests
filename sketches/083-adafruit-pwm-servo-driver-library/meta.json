@@ -1,0 +1,10 @@
+{
+  "rank": 83,
+  "library": "Adafruit PWM Servo Driver Library",
+  "header": "Adafruit_PWMServoDriver.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=83",
+  "realApiExercise": false
+}

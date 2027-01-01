@@ -1,0 +1,10 @@
+{
+  "rank": 94,
+  "library": "Adafruit MPU6050",
+  "header": "Adafruit_MPU6050.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=94",
+  "realApiExercise": false
+}

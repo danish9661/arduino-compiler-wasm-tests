@@ -1,0 +1,10 @@
+{
+  "rank": 37,
+  "library": "RTClib",
+  "header": "RTClib.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=37",
+  "realApiExercise": true
+}

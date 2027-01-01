@@ -1,0 +1,10 @@
+{
+  "rank": 18,
+  "library": "PubSubClient",
+  "header": "PubSubClient.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=18",
+  "realApiExercise": true
+}

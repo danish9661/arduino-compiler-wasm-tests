@@ -1,0 +1,10 @@
+{
+  "rank": 17,
+  "library": "ArduinoJson",
+  "header": "ArduinoJson.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=17",
+  "realApiExercise": true
+}

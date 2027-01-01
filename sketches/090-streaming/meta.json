@@ -1,0 +1,10 @@
+{
+  "rank": 90,
+  "library": "Streaming",
+  "header": "Streaming.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=90",
+  "realApiExercise": true
+}

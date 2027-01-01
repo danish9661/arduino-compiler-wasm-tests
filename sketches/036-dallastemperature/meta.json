@@ -1,0 +1,10 @@
+{
+  "rank": 36,
+  "library": "DallasTemperature",
+  "header": "DallasTemperature.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=36",
+  "realApiExercise": false
+}

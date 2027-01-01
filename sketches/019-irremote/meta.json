@@ -1,0 +1,23 @@
+{
+  "rank": 19,
+  "library": "IRremote",
+  "header": "IRremote.hpp",
+  "architectures": [
+    "avr",
+    "megaavr",
+    "samd",
+    "esp8266",
+    "esp32",
+    "stm32",
+    "STM32F1",
+    "mbed",
+    "mbed_nano",
+    "rp2040",
+    "mbed_rp2040",
+    "renesas_uno",
+    "riscv",
+    "nRF5"
+  ],
+  "expectNeedle": "LIB_OK=19",
+  "realApiExercise": false
+}

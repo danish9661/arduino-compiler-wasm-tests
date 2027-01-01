@@ -1,0 +1,10 @@
+{
+  "rank": 13,
+  "library": "Adafruit SSD1306",
+  "header": "Adafruit_SSD1306.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=13",
+  "realApiExercise": false
+}

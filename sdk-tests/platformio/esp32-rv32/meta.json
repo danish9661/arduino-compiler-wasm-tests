@@ -1,0 +1,7 @@
+{
+  "mode": "platformio",
+  "family": "esp32-rv32",
+  "fqbn": "esp32:esp32:esp32c6",
+  "backend": "clang",
+  "expectNeedle": "PIO_OK=42"
+}

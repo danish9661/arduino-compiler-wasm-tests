@@ -1,0 +1,10 @@
+{
+  "rank": 27,
+  "library": "Adafruit ADS1X15",
+  "header": "Adafruit_ADS1X15.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=27",
+  "realApiExercise": false
+}

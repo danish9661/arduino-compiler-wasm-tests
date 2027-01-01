@@ -1,0 +1,10 @@
+{
+  "rank": 95,
+  "library": "Adafruit LIS3DH",
+  "header": "Adafruit_LIS3DH.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=95",
+  "realApiExercise": false
+}

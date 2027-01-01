@@ -1,0 +1,20 @@
+{
+  "rank": 66,
+  "library": "ThingSpeak",
+  "header": "ThingSpeak.h",
+  "architectures": [
+    "avr",
+    "esp8266",
+    "sam",
+    "samd",
+    "esp32",
+    "megaavr",
+    "renesas",
+    "renesas_portenta",
+    "renesas_uno",
+    "rp2040",
+    "rp2350"
+  ],
+  "expectNeedle": "LIB_OK=66",
+  "realApiExercise": false
+}

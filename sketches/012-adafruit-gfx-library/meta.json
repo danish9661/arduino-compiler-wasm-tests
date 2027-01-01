@@ -1,0 +1,10 @@
+{
+  "rank": 12,
+  "library": "Adafruit GFX Library",
+  "header": "Adafruit_GFX.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=12",
+  "realApiExercise": false
+}

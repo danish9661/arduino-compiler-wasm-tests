@@ -1,0 +1,10 @@
+{
+  "rank": 46,
+  "library": "Adafruit VS1053 Library",
+  "header": "Adafruit_VS1053.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=46",
+  "realApiExercise": false
+}

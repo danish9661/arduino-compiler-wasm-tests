@@ -1,0 +1,13 @@
+{
+  "rank": 40,
+  "library": "WiFiNINA",
+  "header": "WiFiNINA.h",
+  "architectures": [
+    "samd",
+    "mbed_nano",
+    "megaavr",
+    "zephyr_main"
+  ],
+  "expectNeedle": "LIB_OK=40",
+  "realApiExercise": false
+}

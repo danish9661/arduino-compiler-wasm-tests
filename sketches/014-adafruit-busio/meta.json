@@ -1,0 +1,10 @@
+{
+  "rank": 14,
+  "library": "Adafruit BusIO",
+  "header": "Adafruit_BusIO_Register.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=14",
+  "realApiExercise": false
+}

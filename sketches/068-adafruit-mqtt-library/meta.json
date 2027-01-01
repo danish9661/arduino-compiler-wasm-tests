@@ -1,0 +1,10 @@
+{
+  "rank": 68,
+  "library": "Adafruit MQTT Library",
+  "header": "Adafruit_MQTT.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=68",
+  "realApiExercise": false
+}

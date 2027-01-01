@@ -1,0 +1,10 @@
+{
+  "rank": 67,
+  "library": "Blynk",
+  "header": "Blynk.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=67",
+  "realApiExercise": false
+}

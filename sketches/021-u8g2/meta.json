@@ -1,0 +1,10 @@
+{
+  "rank": 21,
+  "library": "U8g2",
+  "header": "U8g2lib.h",
+  "architectures": [
+    "*"
+  ],
+  "expectNeedle": "LIB_OK=21",
+  "realApiExercise": false
+}
