@@ -1,5 +1,6 @@
 #include "lib_runner.h"
 #include "board_config.h"
+#include <stdint.h>
 #include <CircularBuffer.hpp>
 
 bool test_lib_init() {
